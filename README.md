@@ -51,7 +51,6 @@ MCP·Agent Skills로 도구 연동과 반복 검증 절차를 구성하고, Hook
 ![SAM 2.1](https://img.shields.io/badge/SAM_2.1-0467DF?style=flat-square)
 ![SVOR](https://img.shields.io/badge/SVOR-475569?style=flat-square)
 ![RelightVid](https://img.shields.io/badge/RelightVid-7C3AED?style=flat-square)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 
 **☁️ Cloud & DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
