@@ -13,20 +13,36 @@ AI가 대화를 넘어 도구를 사용하고 실제 업무를 처리하는 시�
 
 ## Tech stack
 
-**Languages & Backend**  
+**Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**AI & Agents**  
+![OpenAI-compatible API](https://img.shields.io/badge/OpenAI--compatible_API-412991?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-0F766E?style=flat-square)
+![Structured Outputs](https://img.shields.io/badge/Structured_Outputs-334155?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-181717?style=flat-square)
+
+**Backend & Real-time**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-334155?style=flat-square)
+![WebSocket](https://img.shields.io/badge/WebSocket-475569?style=flat-square)
+![SSE](https://img.shields.io/badge/SSE-0F766E?style=flat-square)
 
-**AI & Search**  
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+**Database & Search**  
 ![SQLite FTS5](https://img.shields.io/badge/SQLite_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+
+**Vision & GPU Pipeline**  
+![SAM 2.1](https://img.shields.io/badge/SAM_2.1-0467DF?style=flat-square)
+![SVOR](https://img.shields.io/badge/SVOR-475569?style=flat-square)
+![RelightVid](https://img.shields.io/badge/RelightVid-7C3AED?style=flat-square)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 
 **Cloud & DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -34,23 +50,44 @@ AI가 대화를 넘어 도구를 사용하고 실제 업무를 처리하는 시�
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Tools & Collaboration**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+**AI Development Tools**  
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-181717?style=flat-square)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square)
+![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-7C3AED?style=flat-square)
+
+에이전트·백엔드 구현 기술과 개발에 활용하는 AI 도구를 구분했습니다.
 
 ---
 
 ## Awards
 
-- **SSAFY 15기 특화 프로젝트 최우수상** · MOTIF
-- **SSAFY 15기 공통 프로젝트 최우수상** · MODERA
-- **SSAFY 15기 관통 프로젝트 최우수상**
+| 수상 | 과정 | 프로젝트·담당 |
+| :---: | :--- | :--- |
+| **최우수상** | SSAFY 15기 특화 프로젝트 | **MOTIF** · 영상 AI 파이프라인, 온디맨드 GPU 서빙 |
+| **최우수상** | SSAFY 15기 공통 프로젝트 | **MODERA** · 팀장, AI 분석·검색, 인프라 |
+| **최우수상** | SSAFY 15기 관통 프로젝트 | Django 기반 백엔드 REST API 구현 |
 
 ---
 
-## Education
+## Education & training
 
-| 교육 | 기간·내용 |
-| :--- | :--- |
-| 삼성 청년 SW·AI 아카데미(SSAFY) 15기 | 2026.01–2026.12 과정 |
-| 성균관대학교 | 철학 / 미디어커뮤니케이션학 |
+| 구분 | 학교·교육 과정 | 전공·기간 |
+| :---: | :--- | :--- |
+| 학력 | **성균관대학교** | 철학 / 미디어커뮤니케이션학 |
+| SW·AI 교육 | **삼성 청년 SW·AI 아카데미(SSAFY) 15기** | 2026.01–2026.12 과정 |
+
+SSAFY 프로젝트에서 백엔드 API 구현부터 AI 분석·검색, GPU 서빙, 기업 연계 음성 에이전트 개발까지 경험했습니다.
 
 ---
 
@@ -72,14 +109,6 @@ AI가 대화를 넘어 도구를 사용하고 실제 업무를 처리하는 시�
 | :--- | :--- |
 | ADsP | 데이터분석준전문가 |
 | OPIc | IH |
-
----
-
-## Languages
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sejhyun13&theme=github_dark" alt="저장소 언어 분포" width="49%" />
-</p>
 
 ---
 
