@@ -76,7 +76,6 @@ MCP·Agent Skills로 도구 연동과 반복 검증 절차를 구성하고, Hook
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square)
 ![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-7C3AED?style=flat-square)
 
-에이전트·백엔드 구현 기술과 개발에 활용하는 AI 도구를 구분했습니다.
 
 ---
 
