@@ -23,11 +23,19 @@ AI가 대화를 넘어 도구를 사용하고 실제 업무를 처리하는 시�
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 ![Tool Calling](https://img.shields.io/badge/Tool_Calling-0F766E?style=flat-square)
 ![Structured Outputs](https://img.shields.io/badge/Structured_Outputs-334155?style=flat-square)
+
+**Agent Tooling & Workflow**  
 ![MCP](https://img.shields.io/badge/MCP-181717?style=flat-square)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-7C3AED?style=flat-square)
+![Hooks](https://img.shields.io/badge/Hooks-0F766E?style=flat-square)
+![Git Worktree](https://img.shields.io/badge/Git_Worktree-F05032?style=flat-square&logo=git&logoColor=white)
+
+MCP·Agent Skills로 도구 연동과 반복 검증 절차를 구성하고, Hooks로 작업 기록을 자동화합니다.
 
 **Backend & Real-time**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![AsyncIO](https://img.shields.io/badge/AsyncIO-3776AB?style=flat-square&logo=python&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-334155?style=flat-square)
 ![WebSocket](https://img.shields.io/badge/WebSocket-475569?style=flat-square)
 ![SSE](https://img.shields.io/badge/SSE-0F766E?style=flat-square)
@@ -37,6 +45,7 @@ AI가 대화를 넘어 도구를 사용하고 실제 업무를 처리하는 시�
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+![Vector Search](https://img.shields.io/badge/Vector_Search-336791?style=flat-square)
 
 **Vision & GPU Pipeline**  
 ![SAM 2.1](https://img.shields.io/badge/SAM_2.1-0467DF?style=flat-square)
@@ -46,6 +55,7 @@ AI가 대화를 넘어 도구를 사용하고 실제 업무를 처리하는 시�
 
 **Cloud & DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
