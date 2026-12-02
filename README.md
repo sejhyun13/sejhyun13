@@ -107,7 +107,7 @@ SSAFY 프로젝트에서 백엔드 API 구현부터 AI 분석·검색, GPU 서�
 | [MOTIF](https://github.com/sejhyun13/MOTIF) | 아티스트와 팬의 영상을 합성하는 서비스 | 영상 AI 파이프라인, 온디맨드 GPU 서빙·최적화 |
 | [MODERA](https://github.com/sejhyun13/MODERA) | 스크린샷을 정리하고 자연어로 다시 찾는 앱 | 팀장 · AI 분석 서버, 검색 개선·인프라 |
 
-구현 과정과 개선 결과는 [포트폴리오](https://sejhyun13.github.io/portfolio-site/)에 정리했습니다.
+구현 과정과 개선 결과는 [포트폴리오](https://sejhyun13.github.io)에 정리했습니다.
 
 ---
 
@@ -122,6 +122,6 @@ SSAFY 프로젝트에서 백엔드 API 구현부터 AI 분석·검색, GPU 서�
 
 ## 🔗 Links
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://sejhyun13.github.io/portfolio-site/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://sejhyun13.github.io)
 [![GitHub](https://img.shields.io/badge/sejhyun13-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sejhyun13)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sejhyun13@gmail.com)
